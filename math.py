@@ -4,8 +4,16 @@ def Add():
     No3 = No1 + No2    
     print("Addtion is", No3)
 
+def Sub():
+    No1 = int(input("Enter first number: "))
+    No2 = int(input("Enter second number: "))
+    No3 = No1 - No2
+    print("Substaction of two number is: ", No3)
+    
 def main():
     Add()
+    Sub()
 
 if __name__ == "__main__":
+    
     main()
